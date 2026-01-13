@@ -1,0 +1,8 @@
+# 忽略Next.js的构建输出目录
+frontend/.next/
+node_modules/
+# 忽略团队环境下的后端本地配置
+backend/uploads/
+.next/
+frontend/next/backend/ai-eino-interview-agent.exe
+*.exe
